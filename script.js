@@ -3,9 +3,9 @@ document.addEventListener('DOMContentLoaded', () => {
     blocker.id = 'midnight-blocker';
     blocker.style.display = 'none';
     blocker.innerHTML = `
-        <h1>GO TO BED</h1>
+        <h1>Уже ночь иди смотреть на звёзды!</h1>
         <div class="elephant-wrapper">
-            <img src="0.png" alt="Слон из мха" onerror="this.src='https://via.placeholder.com/600x400/141424/4da6ff?text=Слон+из+мха'">
+            <img src="ы.png" alt="нет картинки">
         </div>
     `;
     document.body.appendChild(blocker);
@@ -23,7 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // Проверяем время каждую секунду
-    setInterval(checkTime, 1000);
+    setInterval(checkTime, 10);
     checkTime();
 
     // Тест по кнопке F2

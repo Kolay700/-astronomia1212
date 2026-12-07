@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
     blocker.innerHTML = `
         <h1>Уже ночь иди смотреть на звёзды!</h1>
         <div class="elephant-wrapper">
-            <img src="ы.png" alt="нет картинки">
+            <img src="Ы.png" alt="нет картинки">
         </div>
     `;
     document.body.appendChild(blocker);
@@ -22,11 +22,11 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
-    // Проверяем время каждую секунду
+
     setInterval(checkTime, 10);
     checkTime();
 
-    // Тест по кнопке F2
+
     document.addEventListener('keydown', (e) => {
         if (e.key === 'F2') {
             e.preventDefault();
